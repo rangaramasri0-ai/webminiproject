@@ -1,0 +1,310 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Event Management</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f9;
+        }
+
+        header {
+            background-color: #182848;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        header h1 {
+            margin-bottom: 10px;
+        }
+
+        nav {
+            background-color: #263f70;
+            text-align: center;
+            padding: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: yellow;
+        }
+
+        .banner {
+            background: linear-gradient(
+                rgba(0,0,0,0.6),
+                rgba(0,0,0,0.6)
+            ),
+            url("https://images.unsplash.com/photo-1492684223066-81342ee5ff30");
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        .banner h2 {
+            font-size: 38px;
+            margin-bottom: 15px;
+        }
+
+        .banner p {
+            font-size: 18px;
+        }
+
+        section {
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        section h2 {
+            color: #182848;
+            margin-bottom: 25px;
+        }
+
+        .events {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+        }
+
+        .card {
+            background-color: white;
+            width: 280px;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 10px #ccc;
+        }
+
+        .card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .card h3 {
+            color: #263f70;
+            margin: 15px;
+        }
+
+        .card p {
+            padding: 5px 15px;
+        }
+
+        .card button {
+            background-color: #182848;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            margin: 15px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        .card button:hover {
+            background-color: #e67e22;
+        }
+
+        table {
+            width: 80%;
+            margin: auto;
+            border-collapse: collapse;
+            background-color: white;
+        }
+
+        th, td {
+            border: 1px solid #aaa;
+            padding: 12px;
+        }
+
+        th {
+            background-color: #182848;
+            color: white;
+        }
+
+        form {
+            background-color: white;
+            max-width: 450px;
+            margin: auto;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px #ccc;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border: 1px solid #aaa;
+            border-radius: 5px;
+        }
+
+        form button {
+            background-color: #182848;
+            color: white;
+            padding: 12px;
+            border: none;
+            width: 100%;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        footer {
+            background-color: #182848;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        @media(max-width: 600px) {
+            nav a {
+                display: inline-block;
+                margin: 8px;
+            }
+
+            .banner h2 {
+                font-size: 27px;
+            }
+
+            table {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>COLLEGE EVENT MANAGEMENT</h1>
+        <p>Celebrate Talent, Creativity and Innovation</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#events">Events</a>
+        <a href="#schedule">Schedule</a>
+        <a href="#register">Register</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="banner" id="home">
+        <h2>Welcome to College Fest 2026</h2>
+        <p>Join us and explore exciting events and activities!</p>
+    </div>
+
+    <section id="events">
+        <h2>Our Events</h2>
+
+        <div class="events">
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3">
+                <h3>Technical Events</h3>
+                <p>Coding competitions, Hackathons and Quiz.</p>
+                <button onclick="location.href='#register'">Register Now</button>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063">
+                <h3>Cultural Events</h3>
+                <p>Dance, Singing, Music and Drama.</p>
+                <button onclick="location.href='#register'">Register Now</button>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87">
+                <h3>Workshops</h3>
+                <p>Learn new skills from experts.</p>
+                <button onclick="location.href='#register'">Register Now</button>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="schedule">
+        <h2>Event Schedule</h2>
+
+        <table>
+            <tr>
+                <th>Event</th>
+                <th>Date</th>
+                <th>Time</th>
+            </tr>
+
+            <tr>
+                <td>Coding Competition</td>
+                <td>15 December</td>
+                <td>10:00 AM</td>
+            </tr>
+
+            <tr>
+                <td>Dance Competition</td>
+                <td>16 December</td>
+                <td>11:00 AM</td>
+            </tr>
+
+            <tr>
+                <td>Technical Workshop</td>
+                <td>17 December</td>
+                <td>02:00 PM</td>
+            </tr>
+        </table>
+    </section>
+
+    <section id="register">
+        <h2>Event Registration</h2>
+
+        <form onsubmit="event.preventDefault(); alert('Registration submitted successfully!');">
+
+            <input type="text" placeholder="Enter Your Name" required>
+
+            <input type="email" placeholder="Enter Your Email" required>
+
+            <input type="text" placeholder="Enter Roll Number" required>
+
+            <select required>
+                <option value="">Select Event</option>
+                <option>Technical Events</option>
+                <option>Cultural Events</option>
+                <option>Workshops</option>
+            </select>
+
+            <textarea placeholder="Your Message"></textarea>
+
+            <button type="submit">Submit Registration</button>
+
+        </form>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>Email: collegeevents@gmail.com</p>
+        <p>Phone: 9876543210</p>
+        <p>Address: College Campus, Vijayawada</p>
+    </section>
+
+    <footer>
+        <p>© 2026 College Event Management Website</p>
+        <p>Designed using HTML and CSS</p>
+    </footer>
+
+</body>
+</html>
